@@ -2,33 +2,35 @@
 layout: about 
 --- 
 # About Me
-I'm interested in Natural Language Processing (NLP) and Large Language Models (LLMs). <br /> Currently, I am a Ph.D. student and advised by Prof. [Heuiseok Lim](https://scholar.google.co.kr/citations?user=HMTkz7oAAAAJ&hl=ko&oi=ao)  in the [NLP&AI Lab](http://nlp.korea.ac.kr/). I am scheduled to graduate in this August. 
-<br/>
-Please check my [CV](https://drive.google.com/file/d/10VP6M1zPNI3mdls5ApnVtWdLFQnPviD-/view?usp=sharing) 🤗!
+I am a Staff AI Engineer on the Language AI team at Samsung Electronics, where I work on large language models (LLMs) for the next generation of Bixby. My work focuses on improving multilingual generation quality, developing LLM evaluation frameworks, and making model behavior safer and more reliable.
+
+I earned my Ph.D. in Computer Science and Engineering from Korea University, where I was advised by Prof. [Heuiseok Lim](https://scholar.google.co.kr/citations?user=HMTkz7oAAAAJ&hl=ko&oi=ao) in the [NLP&AI Lab](http://nlp.korea.ac.kr/). My doctoral research focused on dialogue systems, information extraction, and LLM behavior.
+
+Please feel free to check out my [CV](https://drive.google.com/file/d/1QvEdb5UtDR6DPysDPIK_p_kk25Dn8xjq/view?usp=sharing) 🤗!
+
 
 **Contact: jin62304@gmail.com**
 
 # News
+* 09/2026 Joined Samsung Electronics as a Staff AI Engineer to improve multilingual text generation in Bixby's large language models.
 * 01/2026 "I Know, but I Don't Know! How Persona Conflict Undermines Instruction Adherence in Large Language Models" has been accepted to <span style="color:rgb(73, 120, 173)">Findings of EACL 2026</span>.
 
-# Research Interest
-* Natural Language Processing
-* Dialogue and Interactive Systems
-* Information Extraction and Knowledge Grounding
-* Large Language Models
-* Deep Learning
-<br/>
+# Research Interests
+- **LLM evaluation and behavioral reliability** — instruction following, failure analysis, and safety evaluation
+- **Multilingual natural language generation** — evaluating and improving generation quality across languages
+- **Knowledge grounding and information extraction** — extracting structured information and grounding model responses in relevant evidence
+- **Dialogue and interactive systems** — persona consistency and context use in conversation
 
 # Education
 * Korea University (2021/03 - 2026/08)
-  * Ph.D. Candidate in Computer Science & Engineering 
+  * Ph.D. in Computer Science & Engineering 
   * Natural Language Processing and Artificial Intelligence (NLP&AI) Lab.
 
 * Korea University (2013/03 - 2019/02)
-  * B.S Degree Graduate in 
+  * Bachelor's Degree Graduate in 
     * Spanish Language & Literature
     * Language, Brain & Computer (LB&C)
-<br/>
+
 
 # Publications
 ### International Conference
@@ -99,7 +101,7 @@ Junyoung Son, **Jinsung Kim**, Jungwoo Lim, and Heuiseok Lim <br/>
 * KoCHET: a Korean Cultural Heritage corpus for Entity-related Tasks <br/> 
 <span style="color:rgb(73, 120, 173)"> The 29th International Conference on Computational Linguistics (COLING 2022) </span> <br/> 
 Gyeongmin Kim, **Jinsung Kim**, Junyoung Son, and Heuiseok Lim
-<br/>
+
 
 ### International Journal
 * A Large-Scale Dataset for Korean Document-level Relation Extraction from Encyclopedia Texts <br/>
@@ -115,7 +117,7 @@ Suhyune Son, Jungwoo Lim, Seonmin Koo, **Jinsung Kim**, Younghoon Kim, Youngsik 
 * Enhancing Korean Named Entity Recognition With Linguistic Tokenization Strategies <br/> 
 <span style="color:rgb(73, 120, 173)"> IEEE Access, vol. 9, pp. 151814-151823, 2021 </span> <br/> 
 Gyeongmin Kim, Junyoung Son, **Jinsung Kim**, Hyunhee Lee, and Heuiseok Lim  
-<br/>
+
 
 ### Domestic Conference
 * Data Augmentation for Negotiation Dialogues in E-Commerce via Scenario Transfer (시나리오 전이를 활용한 전자상거래 환경에서의 협상 대화 데이터 증강) <br/>
@@ -175,7 +177,7 @@ Jungwoo Lim, Junyoung Son, **Jinsung Kim**, Yuna Hur, Jaehyung Seo, Yoonna Jang,
 ) <br/> 
 <span style="color:rgb(73, 120, 173)"> The 33rd Annual Conference on Human & Cognitive Language Technology (HCLT 2021, 한글 및 한국어정보처리 학술대회) </span> <br/>
 **Jinsung Kim**, Gyeongmin Kim, Junyoung Son, and Heuiseok Lim
-<br/>
+
 
 ### Domestic Journal
 * A Comparative study on the Effectiveness of Segmentation Strategies for Korean Word and Sentence Classification tasks (한국어 단어 및 문장 분류 태스크를 위한 분절 전략의 효과성 연구) <br/> 
