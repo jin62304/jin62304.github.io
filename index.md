@@ -12,7 +12,7 @@ Please feel free to check out my [CV](https://drive.google.com/file/d/1QvEdb5UtD
 **Contact: jin62304@gmail.com**
 
 # News
-* 09/2026 Joined Samsung Electronics as a Staff AI Engineer to improve multilingual text generation in Bixby's large language models.
+* 09/2026 Joined Samsung Electronics as a Staff AI Engineer to improve multilingual text generation in Bixby system and its large language models.
 * 01/2026 "I Know, but I Don't Know! How Persona Conflict Undermines Instruction Adherence in Large Language Models" has been accepted to <span style="color:rgb(73, 120, 173)">Findings of EACL 2026</span>.
 
 # Research Interests
